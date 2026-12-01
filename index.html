@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827"><meta name="description" content="A simple 28-day medicine course tracker">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>28-Day Tracker</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+<header><div class="brand"><img src="icon.svg" alt=""/><div><h1>28-Day Tracker</h1><p>Your course, one day at a time.</p></div></div></header>
+<section class="hero"><div class="progress-copy"><span id="status">Day 2 of 28</span><strong id="percent">7%</strong></div><div class="bar"><div id="barFill"></div></div><p id="remaining">26 days remaining</p></section>
+<section class="instructions"><h2>Daily instructions</h2><div class="instruction"><span class="symbol">🚫</span><div><strong>No alcohol</strong><small>Avoid alcohol throughout the course.</small></div></div><div class="instruction"><span class="symbol">⏰</span><div><strong>Take between 2:45–3:15</strong><small>Stick to this daily timing window.</small></div></div><div class="instruction"><span class="symbol">✓</span><div><strong>Nothing else</strong><small>Follow the instructions above.</small></div></div></section>
+<section class="days"><div class="section-head"><h2>Daily checklist</h2><button id="reset" class="reset">Reset</button></div><p class="sub">Tap a day to mark it complete.</p><div id="grid" class="grid"></div></section>
+<footer>Progress saves automatically on this device.</footer>
+</main><script src="app.js"></script>
+</body></html>
